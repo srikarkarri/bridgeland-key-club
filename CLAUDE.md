@@ -103,7 +103,7 @@ The events calendar (`events.html`) embeds `bridgelandkeyclub@gmail.com`'s Googl
 | What | Where | How |
 |------|-------|-----|
 | Faculty advisor names | `officers.html` lines ~126-127 | Replace "Ms. Placeholder" / "Mr. Placeholder" |
-| Kiwanis email | `shared/data.js` → `kiwanis.email` | Currently `cypresskeyclub@example.org` — replace with the real address |
+| Kiwanis email | `shared/data.js` → `kiwanis.email` | Currently `cypresskiwanis@example.org` — replace with the real address |
 | Slide deck URLs | `slides.html` JS `decks` array | All entries currently point at the generic `docs.google.com/presentation/u/0/` — replace with real per-deck share links |
 
 Officer names, the Lt. Governor name, and the hours-log form URL are already filled in with real data — no longer placeholders.
